@@ -1,0 +1,15 @@
+@font-face{font-family:Outfit;src:url(fontes/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--preto:#0b0d1f;--preto2:#1a1d38;--verm:#c9142b;--creme:#f7f0e6;--amb:#c9142b;--areia:#f7f0e6;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--preto);color:#fff;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}h1,h2,h3{font-family:Outfit,Figtree,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,66px)}p{margin:0;max-width:60ch}a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+.faixa{padding:clamp(56px,7.5vw,112px) max(5vw,20px)}.miolo{max-width:1280px;margin:auto}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;font-weight:700;text-decoration:none;background:var(--verm);color:#fff}
+.bt:hover{background:#e01c36}.bt.v{background:#0b0d1f66;box-shadow:inset 0 0 0 2px #fff}.bt.v:hover{background:#fff;color:var(--preto)}
+.bt.b{background:#fff;color:var(--preto)}.bt.b:hover{background:var(--areia)}
+.som img{width:100%}.som.on img{animation:pulsa .55s 4}@keyframes pulsa{40%{transform:scale(1.09) rotate(-4deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
