@@ -14,7 +14,8 @@ window.VR = {
     { nome: "Apple Music", url: "https://music.apple.com/br/artist/valtene-ricardo/1671317072" },
     { nome: "Deezer",      url: "https://www.deezer.com/artist/201305947" }
   ],
-  // Agenda: enquanto estiver vazia, ela não aparece no site. Exemplo de linha:
+  agendaAberta: 2027,   // ano com datas abertas (0 esconde os meses)
+  // Shows marcados aparecem acima dos meses. Exemplo de linha:
   // { data: "2027-01-31", cidade: "Cidade / MG", local: "Nome do evento", link: "" },
   shows: [],
   // Músicas que tocam no site, nesta ordem. A primeira abre o site. Os mp3 ficam em som/.
