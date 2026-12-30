@@ -1,0 +1,23 @@
+name: Robô do Instagram
+# Horários em UTC: 11, 15, 16, 22 e 23 h = 8, 12, 13, 19 e 20 h de Brasília. Repositório público: não gasta minutos pagos.
+# Só agenda e botão manual. Nunca ligar pull_request aqui: a chave do Instagram mora neste repositório.
+on:
+  schedule:
+    - cron: "3 11,15,16,22,23 * * *"
+  workflow_dispatch:
+concurrency:
+  group: robo
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  robo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Publicar o que está na hora
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python robo/robo.py
